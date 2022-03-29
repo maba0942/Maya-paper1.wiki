@@ -1,13 +1,13 @@
 Welcome to the Maya-paper1 wiki!
+**Genome Analysis**
+**Paper 1**
+**RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum**
 
-|      |Software|Time|Input|output|
-|:----:|:------:|:--:|:---:|:----:|
-|1- Genome assembly|Canu|4.5 h|DNA reads|Assembled genome|
-|2- Assembly evaluation|Quast/MUMmerplot|15 min|Assembled genome|result|
-|3- Structural and functional annotation|Prockka|5 min|Assembled genome(context)|Structural and functional information about the gene|
-|4- Synteny comparison (Homology search)|Blastn(BLAST)|Few minutes|Assembled genome/reference|How similar they are, and we can visualize (Artemis Comparison Tool (ACT))|
-|5- Reads preprocessing (Illumina):trimming and quality control (before and after to check the difference)|(Illumina) Trimmomatic
-Fast QC (before and after to check the differences)|50 min 15 min|1-QC: not assembled DNA 2-trimming: unassembled DNA 3-QC: trimmed|1-result 2-trimmed DNA 3-result|
-|6- RNA-Seq reads (mapping)|Mapping BWA (map to the genome that we assembled)|(paired-end reads): ~ 30 min (1 core) (single reads): < 15 min (1 core)|RNA sequence / the genome that we assembled|Alignment result|
-|7- Differential expression|Htseq|2-7 h (1 core)|RNA seq data|    |
-|8- Visualization of the genomes|	|Deseq2(R)|	|Few min|	|data|	|Plot in R|
+**Authors:**
+Xinglin Zhang, Vincent de Maat, Ana M. Guzmán Prieto, Tomasz K. Prajsnar, Jumamurat R. Bayjanov, Mark de Been, Malbert R. C. Rogers, Marc J. M. Bonten, Stéphane Mesnage, Rob J. L. Willems and Willem van Schaik
+
+**Aim:**
+The goal of this project is to assemble the genome of Enterococcus faecium based on three different types of raw reads (Nanopore, PacBio, Illumina). And then we want to compare expression levels of the bacteria grown in a rich medium vs in human serum to identify genes that are essential for survival in humans. These could be potential targets for developing new drugs.
+
+**Project Plan:**
+![image](https://user-images.githubusercontent.com/98015207/160596431-f05ccf0b-e4a5-4141-8565-32619804d947.png)

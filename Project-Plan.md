@@ -13,12 +13,12 @@ The goal of this research is to assemble the genome of Enterococcus faecium usin
 ### **Project Plan:**
 ![image](https://user-images.githubusercontent.com/98015207/160596431-f05ccf0b-e4a5-4141-8565-32619804d947.png)
 
-### **Project Organization**
+### **Project Organization:**
 Organizing the data structure initially is incredibly significant since the project has a large amount of Data.
 Here are some important steps:
-following the proposed structure
-Organizing the working directory to keep track of all Results & Data.
-In analyses, all the steps and methods should have their own folders where files will be numerically organized. 
-
-
+* Following the proposed structure
+* Organizing the working directory to keep track of all Results & Data.
+* All the methods and steps in analyses have their own folders which are sorted numerically. 
+* Having folders of the data directory for metadata & raw data & trimmed data.
+* Sorting codes by the method numerically. 
 

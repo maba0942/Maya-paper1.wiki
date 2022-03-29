@@ -11,7 +11,8 @@ Xinglin Zhang, Vincent de Maat, Ana M. Guzmán Prieto, Tomasz K. Prajsnar, Jumam
 The goal of this research is to assemble the genome of Enterococcus faecium using three types of raw data (Illumina, PacBio, Nanopore). Then comparing the expression levels of bacteria cultured in a rich medium vs. human serum to find genes that are required for human survival. These could be possible medication development targets.
 
 ### **Project Plan:**
-![image](https://user-images.githubusercontent.com/98015207/160596431-f05ccf0b-e4a5-4141-8565-32619804d947.png)
+![image](https://user-images.githubusercontent.com/98015207/160608726-7fad7855-3b54-435f-a252-07c42da0467c.png)
+
 
 ### **Project Organization:**
 Organizing the data structure initially is incredibly significant since the project has a large amount of Data.

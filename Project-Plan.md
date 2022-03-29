@@ -3,7 +3,7 @@ Welcome to the Maya-paper1 wiki!
 ### **Paper 1**
 **RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum**
 
-### **Authors:**
+**Authors:**
 Xinglin Zhang, Vincent de Maat, Ana M. Guzmán Prieto, Tomasz K. Prajsnar, Jumamurat R. Bayjanov, Mark de Been, Malbert R. C. Rogers, Marc J. M. Bonten, Stéphane Mesnage, Rob J. L. Willems and Willem van Schaik
 
 ### **Aim:**

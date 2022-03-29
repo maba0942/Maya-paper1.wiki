@@ -7,7 +7,7 @@ Welcome to the Maya-paper1 wiki!
 Xinglin Zhang, Vincent de Maat, Ana M. Guzmán Prieto, Tomasz K. Prajsnar, Jumamurat R. Bayjanov, Mark de Been, Malbert R. C. Rogers, Marc J. M. Bonten, Stéphane Mesnage, Rob J. L. Willems and Willem van Schaik
 
 ### **Aim:**
-The goal of this research is to assemble the genome of Enterococcus faecium using three types of raw data (Nanopore, PacBio, Illumina). Then comparing the expression levels of bacteria cultured in a rich medium vs. human serum to find genes that are required for human survival. These could be possible medication development targets.
+The goal of this research is to assemble the genome of Enterococcus faecium using three types of raw data (Illumina, PacBio, Nanopore). Then comparing the expression levels of bacteria cultured in a rich medium vs. human serum to find genes that are required for human survival. These could be possible medication development targets.
 
 ### **Project Plan:**
 ![image](https://user-images.githubusercontent.com/98015207/160596431-f05ccf0b-e4a5-4141-8565-32619804d947.png)

@@ -1,7 +1,8 @@
 ## 2022/03/29
 Clone github to uppmax
 
-![image](https://user-images.githubusercontent.com/98015207/160831095-92dd6b7e-6f0c-40d1-9685-0d0a47091baa.png)
+![image](https://user-images.githubusercontent.com/98015207/160832034-90b05f1a-fa71-41b2-ab7c-5613bff2698c.png)
+
 
 
 

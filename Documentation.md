@@ -7,10 +7,10 @@ Clone github to uppmax
 
 
 ## 2022/03/30
-Clone github to uppmax
-set up folders
-Do not upload big data files to Githaub
-Start analysis
+*Clone github to uppmax
+*set up folders
+*Do not upload big data files to Githaub
+*Start analysis
 
 ![image](https://user-images.githubusercontent.com/98015207/160830761-55741868-4b9a-4f1b-818d-ef48de3a7425.png)
 

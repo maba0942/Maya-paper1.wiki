@@ -14,6 +14,11 @@ The goal of this research is to assemble the genome of Enterococcus faecium usin
 ![image](https://user-images.githubusercontent.com/98015207/160608726-7fad7855-3b54-435f-a252-07c42da0467c.png)
 
 
+### **Time line:**
+
+
+
+
 ### **Project Organization:**
 Organizing the data structure initially is incredibly significant since the project has a large amount of Data.
 Here are some important steps:

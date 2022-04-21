@@ -30,6 +30,23 @@ Here are some important steps:
 * Sorting codes by the method numerically. 
 
 ### **Time Line:**
+|   Date  |     Goal      |
+| ------- | ------------- |
+|   24/3  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ###### 24/3: Project planning
 ###### 29/3: Project planning
 ###### 8/4: Genome Assembly

@@ -30,22 +30,21 @@ Here are some important steps:
 * Sorting codes by the method numerically. 
 
 ### **Time Line:**
-|   Date  |     Goal      |
-| ------- | ------------- |
-|   24/3  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|   Date  |     Goal       |
+| ------- | -------------- |
+|   24/3  |Project planning|
+|   29/3  | Project planning |
+|    8/4  | Content Cell  |
+|   19/4  | Content Cell  |
+|   21/4  | Content Cell  |
+|   27/4  | Content Cell  |
+|   28/4  | Content Cell  |
+|    3/5  | Content Cell  |
+|   11/5  | Content Cell  |
+|   13/5  | Content Cell  |
+|   16/5  | Content Cell  |
+|   17/5  | Content Cell  |
+
 
 ###### 24/3: Project planning
 ###### 29/3: Project planning

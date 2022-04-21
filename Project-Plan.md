@@ -31,16 +31,16 @@ Here are some important steps:
 
 ### **Time Line:**
 #### 24/3: Seminar
-### 29/3: Project planning
-### 8/4: Genome Assembly
-# 19/4: Assembly evaluation
-# 21/4: Annotation
-# 27/4: Aligner
-# 28/4: Differential Expression
-# 3/5:
-# 11/5:
-# 13/5:
-# 16/5:
-# 17/5:
+#### 29/3: Project planning
+#### 8/4: Genome Assembly
+#### 19/4: Assembly evaluation
+#### 21/4: Annotation
+#### 27/4: Aligner
+#### 28/4: Differential Expression
+#### 3/5:
+#### 11/5:
+#### 13/5:
+#### 16/5:
+#### 17/5:
 
 

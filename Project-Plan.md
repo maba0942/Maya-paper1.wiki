@@ -30,9 +30,9 @@ Here are some important steps:
 * Sorting codes by the method numerically. 
 
 ### **Time Line:**
-# 24/3: Seminar
-# 29/3: Project planning
-# 8/4: Genome Assembly
+### 24/3: Seminar
+### 29/3: Project planning
+### 8/4: Genome Assembly
 # 19/4: Assembly evaluation
 # 21/4: Annotation
 # 27/4: Aligner

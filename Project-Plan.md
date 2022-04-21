@@ -30,7 +30,7 @@ Here are some important steps:
 * Sorting codes by the method numerically. 
 
 ### **Time Line:**
-##### 24/3: Seminar
+####### 24/3: Seminar
 #### 29/3: Project planning
 #### 8/4: Genome Assembly
 #### 19/4: Assembly evaluation

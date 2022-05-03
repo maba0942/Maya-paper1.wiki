@@ -12,7 +12,8 @@ The goal of this research is to assemble the genome of Enterococcus faecium usin
 
 ### **Project Plan:**
 
-![image](https://user-images.githubusercontent.com/98015207/160608726-7fad7855-3b54-435f-a252-07c42da0467c.png)
+![image](https://user-images.githubusercontent.com/98015207/166445407-4adfc350-a827-42f9-9b8f-55b94ab57be3.png)
+
 
 
 
@@ -29,34 +30,8 @@ Here are some important steps:
 * Having folders of the data directory for metadata & raw data & trimmed data.
 * Sorting codes by the method numerically. 
 
-### **Time Line:**
-|   Date  |     Goal       |
-| ------- | -------------- |
-|   24/3  |Project planning|
-|   29/3  | Project planning |
-|    8/4  | Content Cell  |
-|   19/4  | Content Cell  |
-|   21/4  | Content Cell  |
-|   27/4  | Content Cell  |
-|   28/4  | Content Cell  |
-|    3/5  | Content Cell  |
-|   11/5  | Content Cell  |
-|   13/5  | Content Cell  |
-|   16/5  | Content Cell  |
-|   17/5  | Content Cell  |
 
 
-###### 24/3: Project planning
-###### 29/3: Project planning
-###### 8/4: Genome Assembly
-###### 19/4: Assembly evaluation
-###### 21/4: Structural and functional Annotation
-###### 27/4: Synteny comparison (Homology search)
-###### 28/4: Reads preprocessing (Illumina)
-###### 3/5: RNA-Seq reads (mapping)
-###### 11/5: Differential Expression
-###### 13/5: Visualization of the genomes
-###### 16/5: Preparing for the presentation
-###### 17/5: Preparing for the presentation
+
 
 

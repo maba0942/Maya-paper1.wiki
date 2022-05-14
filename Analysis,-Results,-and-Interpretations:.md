@@ -1,5 +1,7 @@
 Welcome to the Maya-paper1 wiki!
-1.	Genome assembly:
+**Genome Analysis**
+### **Paper 1**
+###1.	Genome assembly:
 Canu (software) 
 Input Data: DNA reads
 Output Data: Assembled genome 

@@ -4,19 +4,16 @@ The first step is to do assembly for the PacBio DNA reads throughout the Canu so
  
 ![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
 
+****
+and according 
 
 
-And according to the report file which we got from the result, we can see that we have 100836 reads and more details related to the length of reads we can figure out in the image below 
-
-![image](https://user-images.githubusercontent.com/98015207/168478676-2bf4144c-12ea-4dbe-9da5-cfbd7cdac81d.png)
-
-
-
-
+![image](https://user-images.githubusercontent.com/98015207/168478561-598d9319-150d-43a3-941c-c9f504ec9b0b.png)
 
 ### **2. Assembly Evaluation:**
-Quast (software)
-![image](https://user-images.githubusercontent.com/98015207/168480471-a318ae61-d615-432d-b5dc-f4dbc9b040d5.png)
+**Quast**
+ 
+![image](https://user-images.githubusercontent.com/98015207/168479190-34c0564e-9095-4a84-9576-111894455aa7.png)
 
 
 Input Data: Assembled genome

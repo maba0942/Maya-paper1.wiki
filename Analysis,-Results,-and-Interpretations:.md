@@ -2,7 +2,8 @@
 ### **1. Genome assembly:**
 The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly. 
  
-![image](https://user-images.githubusercontent.com/98015207/168476414-c3171252-9184-46c5-a79b-227a65d55c3f.png)
+![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
+
 
 ### **2. Assembly Evaluation:**
 Quast (software)

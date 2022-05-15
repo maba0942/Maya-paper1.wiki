@@ -5,6 +5,15 @@ The first step is to do assembly for the PacBio DNA reads throughout the Canu so
 ![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
 
 
+
+And according to the report file which we got from the result, we can see that we have 100836 reads and more details related to the length of reads we can figure out in the image below 
+
+![image](https://user-images.githubusercontent.com/98015207/168478676-2bf4144c-12ea-4dbe-9da5-cfbd7cdac81d.png)
+
+
+
+
+
 ### **2. Assembly Evaluation:**
 Quast (software)
 Input Data: Assembled genome

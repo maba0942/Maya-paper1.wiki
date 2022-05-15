@@ -4,6 +4,11 @@ The first step is to do assembly for the PacBio DNA reads throughout the Canu so
  
 ![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
 
+Output files are named using the ‘-p’ prefix
+genomeSize deosn't need to be exact, so here I used round(2.8m) = 3m, where 2.8m is the figure from the paperby Zhang.
+-pacbio-raw specifies the raw data files.
+From the output we can find Enterococci.contigs.fasta, which is the assembled sequence of interest.
+
 
 ### **2. Assembly Evaluation:**
 Quast (software)

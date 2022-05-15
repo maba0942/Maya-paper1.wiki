@@ -12,7 +12,7 @@ And according to the report file which we got from the result, we can see that w
 
 ### **2. Assembly Evaluation:**
 **Quast**
- 
+In order to evaluate our assembled genome we use Quast software which creates statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tsv).
 ![image](https://user-images.githubusercontent.com/98015207/168479190-34c0564e-9095-4a84-9576-111894455aa7.png)
 
 

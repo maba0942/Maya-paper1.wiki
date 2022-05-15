@@ -16,6 +16,9 @@ And according to the report file which we got from the result, we can see that w
 
 ### **2. Assembly Evaluation:**
 Quast (software)
+![image](https://user-images.githubusercontent.com/98015207/168480471-a318ae61-d615-432d-b5dc-f4dbc9b040d5.png)
+
+
 Input Data: Assembled genome
 Output Data: result
 ### **3. Structural and functional annotation:**

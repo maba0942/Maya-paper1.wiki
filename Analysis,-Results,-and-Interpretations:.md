@@ -43,10 +43,12 @@ Mapping BWA (map to the genome that we assembled) (Software)
 Input Data: RNA sequence / the genome that we assembled
 Output Data: Alignment result
 ### **7. Differential expression**
-Htseq+ Deseq2(R) (software)
+Htseq (software)
 Input Data: Alignment result with mapped RNA
 Output Data: The RNA counts
 ### **8. Visualization of the genomes (R)**
+![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
+
 Input Data: Differential expression table in R
 Output Data: Plot in R
 

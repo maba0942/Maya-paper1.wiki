@@ -49,6 +49,11 @@ Output Data: The RNA counts
 ### **8. Visualization of the genomes (R)**
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 
+![image](https://user-images.githubusercontent.com/98015207/168658624-fc3a50a6-53fc-4661-9653-57fd977802f7.png)
+
+![image](https://user-images.githubusercontent.com/98015207/168658751-e0491b3c-7d7a-4e6b-81d5-a5d6b6c6a21f.png)
+
+
 Input Data: Differential expression table in R
 Output Data: Plot in R
 

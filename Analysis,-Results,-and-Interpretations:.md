@@ -30,8 +30,15 @@ Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
 ### **5. Reads preprocessing (Illumina):** 
 trimming and quality control (before and after to check the difference)
-(Illumina) Trimmomatic
 Fast QC (before and after to check the differences)
+
+**Quality Control before trimming**
+![image](https://user-images.githubusercontent.com/98015207/168660653-887110e3-4461-4f2e-9ac9-1bb6c5f63396.png)
+
+
+**(Illumina) Trimmomatic**
+
+**Quality Control after trimming**
 Input Data: 1-QC: not assembled DNA
             2-trimming: unassembled DNA
             3-QC: trimmed

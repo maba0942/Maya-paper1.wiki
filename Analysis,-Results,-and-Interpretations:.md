@@ -33,18 +33,31 @@ trimming and quality control (before and after to check the difference)
 Fast QC (before and after to check the differences)
 
 **Quality Control before trimming**
-![image](https://user-images.githubusercontent.com/98015207/168660653-887110e3-4461-4f2e-9ac9-1bb6c5f63396.png)
-![image](https://user-images.githubusercontent.com/98015207/168661136-c7294ee8-54ee-4df2-97ec-9ca9d4c552b9.png)
-![image](https://user-images.githubusercontent.com/98015207/168661224-5f1f3967-6fa4-4816-9f7f-372e3dd94e0f.png)
-![image](https://user-images.githubusercontent.com/98015207/168661313-a7028b63-c874-40cc-ac4d-b99883b19eeb.png)
+E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)
+
+
+E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811289-f46e8c84-25bd-48cc-8793-3bd1c27adfdd.png)
+
 
 
 
 **(Illumina) Trimmomatic**
 
 **Quality Control after trimming**
-![image](https://user-images.githubusercontent.com/98015207/168661407-21457a7f-37dc-40c4-b323-58cac40cee57.png)
-![image](https://user-images.githubusercontent.com/98015207/168661483-4b78be06-9185-46d2-8091-960de213c924.png)
+lane1_forward_paired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811406-50e0fd36-db62-415c-9dd9-e842e41cd1d2.png)
+
+lane1_forward_unpaired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811532-d75e4618-3253-47c3-a7f2-9d0bb90a713a.png)
+
+lane1_reverse_paired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811626-5f739273-6ed3-41bd-a763-e4956dcebbfc.png)
+
+lane1_reverse_unpaired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811807-d0609ae1-660d-4772-937b-c90e2da6d376.png)
+
 
 Input Data: 1-QC: not assembled DNA
             2-trimming: unassembled DNA

@@ -1,0 +1,100 @@
+##### Welcome to the Maya-paper1 wiki!
+### **1. Genome assembly:**
+The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly. 
+ 
+![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
+
+****
+And according to the report file which we got from the result, we can see that we have 100836 reads and more details related to the length of reads we can figure out in the image below
+
+
+![image](https://user-images.githubusercontent.com/98015207/168478561-598d9319-150d-43a3-941c-c9f504ec9b0b.png)
+
+### **2. Assembly Evaluation:**
+**Quast**
+
+![image](https://user-images.githubusercontent.com/98015207/168479190-34c0564e-9095-4a84-9576-111894455aa7.png)
+
+In order to evaluate our assembled genome we use Quast software which creates statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tex). 
+
+![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
+
+
+Input Data: Assembled genome
+Output Data: result
+### **3. Structural and functional annotation:**
+Prockka (software) 
+Input Data: Assembled genome(context)
+Output Data: Structural and functional information about the gene
+![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
+
+### **4. Synteny comparison (Homology search):**
+Blastn (BLAST)
+![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
+
+Input Data: Assembled genome/reference genome
+Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
+### **5. Reads preprocessing (Illumina):** 
+trimming and quality control (before and after to check the difference)
+Fast QC (before and after to check the differences)
+
+**Quality Control before trimming**
+E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)
+
+
+E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811289-f46e8c84-25bd-48cc-8793-3bd1c27adfdd.png)
+
+
+
+
+**(Illumina) Trimmomatic**
+
+**Quality Control after trimming**
+lane1_forward_paired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811406-50e0fd36-db62-415c-9dd9-e842e41cd1d2.png)
+
+lane1_forward_unpaired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811532-d75e4618-3253-47c3-a7f2-9d0bb90a713a.png)
+
+lane1_reverse_paired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811626-5f739273-6ed3-41bd-a763-e4956dcebbfc.png)
+
+lane1_reverse_unpaired.fq.gz
+![image](https://user-images.githubusercontent.com/98015207/168811807-d0609ae1-660d-4772-937b-c90e2da6d376.png)
+
+
+Input Data: 1-QC: not assembled DNA
+            2-trimming: unassembled DNA
+            3-QC: trimmed
+Output Data: 1-HTML file with quality
+             2-trimmed DNA
+             3- HTML file with quality
+### **6. RNA-Seq reads (mapping)**
+Mapping BWA (map to the genome that we assembled) (Software)
+Input Data: RNA sequence / the genome that we assembled
+Output Data: Alignment result
+### **7. Differential expression**
+Htseq (software)
+Input Data: Alignment result with mapped RNA
+Output Data: The RNA counts
+### **8. Visualization of the genomes (R)**
+![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
+
+
+**#5 Top maximum value**
+head(res[order(-res$log2FoldChange),],5)
+![image](https://user-images.githubusercontent.com/98015207/168660352-c6a9df9f-51f0-4cba-bdfb-9b23f8a5bec7.png)
+
+**#5 Top minimum value**
+head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
+![image](https://user-images.githubusercontent.com/98015207/168660212-31da8b5b-65e8-4125-b528-a2e133cd8b4a.png)
+
+
+
+Input Data: Differential expression table in R
+Output Data: Plot in R
+
+
+

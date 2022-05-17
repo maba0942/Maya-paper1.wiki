@@ -26,6 +26,8 @@ Input Data: Assembled genome(context)
 Output Data: Structural and functional information about the gene
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)
+![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
+
 Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
 ### **5. Reads preprocessing (Illumina):** 

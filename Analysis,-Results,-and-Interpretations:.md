@@ -17,6 +17,8 @@ And according to the report file which we got from the result, we can see that w
 
 In order to evaluate our assembled genome we use Quast software which creates statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tex). 
 
+![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
+
 
 Input Data: Assembled genome
 Output Data: result

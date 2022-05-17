@@ -80,8 +80,13 @@ Output Data: The RNA counts
 ### **8. Visualization of the genomes (R)**
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 
+
+#5 Top maximum value
+head(res[order(-res$log2FoldChange),],5)
 ![image](https://user-images.githubusercontent.com/98015207/168660352-c6a9df9f-51f0-4cba-bdfb-9b23f8a5bec7.png)
 
+#5 Top minimum value
+head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
 ![image](https://user-images.githubusercontent.com/98015207/168660212-31da8b5b-65e8-4125-b528-a2e133cd8b4a.png)
 
 

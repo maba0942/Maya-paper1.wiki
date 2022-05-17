@@ -24,6 +24,8 @@ Output Data: result
 Prockka (software) 
 Input Data: Assembled genome(context)
 Output Data: Structural and functional information about the gene
+![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
+
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)
 ![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)

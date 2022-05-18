@@ -1,4 +1,5 @@
-#### Welcome to the Maya-paper1 wiki!
+****
+#### Welcome to Maya-paper1 wiki!
 ****
 ### **1. Genome assembly:**
 The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly.

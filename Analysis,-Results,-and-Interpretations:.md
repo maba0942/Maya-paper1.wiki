@@ -32,8 +32,8 @@ quast.py /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assemb
 In order to evaluate our assembled genome we use Quast software which creates statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tex). 
 
 ![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
-
-_Here we can see in the report as a result that:  
+  
+_Here we can see in the report as a result that:_  
 _•	The GC(%) is almost equal to Reference GC (%)_  
 _•	The total length is almost equal to reference length._  
 _•	N50=NG50_  

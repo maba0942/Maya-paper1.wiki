@@ -163,24 +163,7 @@ bwa index /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assem
 
 bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
 /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_anal$
-bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797973_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797973_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_anal$
-
-bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797974_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/trim_paired_ERR1797974_pass_2.fastq.gz | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_BH_paired_ERR1797974.bam
-
-bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797969_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797969_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_a$
-bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797970_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797970_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_a$
-bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797971_pass_1.fastq.gz \
-/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797971_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_Serum_paired_ERR1797971.bam
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_BH_paired_ERR1797972.bam
 ```
 ****
 ### **8. Visualization of the genomes (R)**

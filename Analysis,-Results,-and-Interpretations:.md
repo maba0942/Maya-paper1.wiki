@@ -167,6 +167,41 @@ bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembl
 ```
 ****
 ### **8. Visualization of the genomes (R)**
+```
+#Downloading the packages
+if (!requireNamespace("BiocManager", quietly = TRUE))
+install.packages("BiocManager")
+BiocManager::install("DESeq2", version = "3.14")
+library("DESeq2")
+
+# directory is where my htseq-count output files are located.
+directory <- "C:/Users/mayab/Desktop/Htseq_output/"
+
+
+#samplesFiles is a variable which points to my htseq-count output files
+sampleFiles <- grep("RNA_mapping",list.files(directory),value=TRUE)
+
+
+#and select those files which contain the string "RNA_mapping" using grep.
+sampleCondition <- as.factor(c('BH','BH','BH','Serum','Serum','Serum'))
+sampleTable <- data.frame(sampleName = sampleFiles,
+                          fileName = sampleFiles,
+                          condition = sampleCondition)
+sampleTable$condition <- factor(sampleTable$condition)
+
+
+# build the DESeqDataSet 
+library("DESeq2")
+ddsHTSeq <- DESeqDataSetFromHTSeqCount(sampleTable = sampleTable,
+                                       directory = directory,
+                                       design= ~ condition)
+dds <- DESeq(ddsHTSeq)
+
+#Differential expression analysis
+dds <- DESeq(dds)
+res <- results(dds)
+res
+```
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 
 

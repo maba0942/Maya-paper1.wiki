@@ -134,7 +134,7 @@ Output Data: 1-HTML file with quality
              2-trimmed DNA
              3- HTML file with quality
 ****
-### **6. RNA-Seq reads (mapping)**
+### **6. RNA-Seq reads (mapping):**
 Mapping BWA (map to the genome that we assembled) (Software)
 Input Data: RNA sequence / the genome that we assembled
 Output Data: Alignment result
@@ -147,7 +147,7 @@ module load FastQC
 fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_unpaired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_unpaired.fq.gz --outdir=/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/FastQC_after_trimming_output
 ```
 ****
-### **7. Differential expression**
+### **7. Differential expression:**
 Htseq (software)
 Input Data: Alignment result with mapped RNA
 Output Data: The RNA counts
@@ -165,7 +165,7 @@ bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembl
 /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_BH_paired_ERR1797972.bam
 ```
 ****
-### **8. Visualization of the genomes (R)**
+### **8. Visualization of the genomes (R):**
 ```
 #Downloading the packages
 if (!requireNamespace("BiocManager", quietly = TRUE))

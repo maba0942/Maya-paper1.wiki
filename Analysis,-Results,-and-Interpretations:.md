@@ -47,6 +47,22 @@ _Which consider as good results._
 Prockka (software) 
 Input Data: Assembled genome(context)
 Output Data: Structural and functional information about the gene
+```
+# Loading modules
+module load bioinfo-tools
+module load prokka
+
+
+# Commands
+
+prokka \
+--outdir /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/annotation_output_data \
+--force \
+--prefix annotation_output_data_prokka \
+--genus Enterococcus \
+--species faecium \
+--strain E745 \                                                                                                                                                                                                    --gram +/pos \                                                                                                                                                                                                     /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
+```
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
 ****
 ### **4. Synteny comparison (Homology search):**

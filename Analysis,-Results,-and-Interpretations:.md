@@ -33,6 +33,15 @@ In order to evaluate our assembled genome we use Quast software which creates st
 
 ![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
 
+Here we can see in the report as a result that:
+•	The GC(%) is almost equal to Reference GC (%)
+•	The total length is almost equal to reference length.
+•	N50=NG50
+•	N75=NG75
+•	L75=LG75
+•	Largest contig is almost equal to total length
+Which consider as good results.
+
 ### **3. Structural and functional annotation:**
 Prockka (software) 
 Input Data: Assembled genome(context)

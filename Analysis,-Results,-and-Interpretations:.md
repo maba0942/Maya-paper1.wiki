@@ -74,6 +74,7 @@ Output Data: How similar they are, and we can visualize (Artemis Comparison Tool
 ### **5. Reads preprocessing (Illumina):** 
 trimming and quality control (before and after to check the difference)
 Fast QC (before and after to check the differences)
+**5.1 Quality Control before trimming:**
 ```
 #Dowloading modules
 
@@ -84,7 +85,7 @@ module load FastQC
 fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz --outdir=/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/FastQC_before_trimming_output
 ```
 
-**Quality Control before trimming**
+
 E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
 ![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)
 
@@ -95,7 +96,7 @@ E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
 
 
 
-**(Illumina) Trimmomatic**
+**5.2 (Illumina) Trimmomatic:**
 ```
 # Loading modules
 module load bioinfo-tools
@@ -106,7 +107,7 @@ trimmomatic PE /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genom
 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 ```
 
-**Quality Control after trimming**
+**5.3 Quality Control after trimming:**
 ```
 #Dowloading modules
 module load bioinfo-tools
@@ -139,6 +140,14 @@ Output Data: 1-HTML file with quality
 Mapping BWA (map to the genome that we assembled) (Software)
 Input Data: RNA sequence / the genome that we assembled
 Output Data: Alignment result
+```
+#Dowloading modules
+module load bioinfo-tools
+module load FastQC
+
+#FastQC for trimmed-DNA
+fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_unpaired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_unpaired.fq.gz --outdir=/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/FastQC_after_trimming_output
+```
 ****
 ### **7. Differential expression**
 Htseq (software)

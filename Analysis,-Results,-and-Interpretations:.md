@@ -1,8 +1,6 @@
 ##### Welcome to the Maya-paper1 wiki!
 ### **1. Genome assembly:**
-The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly. 
- 
-![image](https://user-images.githubusercontent.com/98015207/168476520-8fdfac2a-9c84-4566-8d92-b7e47f033dd3.png)
+The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly.
 
 ****
 ```
@@ -22,12 +20,10 @@ And according to the report file which we got from the result, we can see that w
 **Quast**
 ```
 # Loading modules
-
 module load bioinfo-tools
 module load quast
 
 # Commands
-
 quast.py /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
 -r /home/mayaba/Maya/Maya-paper1/genome_analyses/data/reference_genome.fna.gz \
 -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data

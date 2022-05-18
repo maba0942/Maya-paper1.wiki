@@ -54,7 +54,6 @@ module load prokka
 
 
 # Commands
-
 prokka \
 --outdir /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/annotation_output_data \
 --force \
@@ -75,6 +74,15 @@ Output Data: How similar they are, and we can visualize (Artemis Comparison Tool
 ### **5. Reads preprocessing (Illumina):** 
 trimming and quality control (before and after to check the difference)
 Fast QC (before and after to check the differences)
+```
+#Dowloading modules
+
+module load bioinfo-tools
+module load FastQC
+
+#FastQC for not assembled-DNA (before trimming)
+fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz --outdir=/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/FastQC_before_trimming_output
+```
 
 **Quality Control before trimming**
 E745-1.L500_SZAXPI015146-56_1_clean.fq.gz

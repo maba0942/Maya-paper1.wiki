@@ -1,8 +1,9 @@
 ##### Welcome to the Maya-paper1 wiki!
+****
 ### **1. Genome assembly:**
 The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly.
 
-****
+
 ```
 # Loading modules
 module load bioinfo-tools
@@ -15,7 +16,7 @@ And according to the report file which we got from the result, we can see that w
 
 
 ![image](https://user-images.githubusercontent.com/98015207/168478561-598d9319-150d-43a3-941c-c9f504ec9b0b.png)
-
+****
 ### **2. Assembly Evaluation:**
 **Quast**
 ```
@@ -41,7 +42,7 @@ _•	N75=NG75_
 _•	L75=LG75_  
 _•	Largest contig is almost equal to total length_  
 _Which consider as good results._
-
+****
 ### **3. Structural and functional annotation:**
 Prockka (software) 
 Input Data: Assembled genome(context)

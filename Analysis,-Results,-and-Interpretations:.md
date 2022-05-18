@@ -52,7 +52,6 @@ Output Data: Structural and functional information about the gene
 module load bioinfo-tools
 module load prokka
 
-
 # Commands
 prokka \
 --outdir /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/annotation_output_data \

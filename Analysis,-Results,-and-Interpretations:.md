@@ -1,4 +1,4 @@
-##### Welcome to the Maya-paper1 wiki!
+#### Welcome to the Maya-paper1 wiki!
 ****
 ### **1. Genome assembly:**
 The first step is to do assembly for the PacBio DNA reads throughout the Canu software. This software does quality control, correction, trimming, and de novo assembly.
@@ -48,13 +48,14 @@ Prockka (software)
 Input Data: Assembled genome(context)
 Output Data: Structural and functional information about the gene
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
-
+****
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)
 ![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
 
 Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
+****
 ### **5. Reads preprocessing (Illumina):** 
 trimming and quality control (before and after to check the difference)
 Fast QC (before and after to check the differences)
@@ -92,14 +93,17 @@ Input Data: 1-QC: not assembled DNA
 Output Data: 1-HTML file with quality
              2-trimmed DNA
              3- HTML file with quality
+****
 ### **6. RNA-Seq reads (mapping)**
 Mapping BWA (map to the genome that we assembled) (Software)
 Input Data: RNA sequence / the genome that we assembled
 Output Data: Alignment result
+****
 ### **7. Differential expression**
 Htseq (software)
 Input Data: Alignment result with mapped RNA
 Output Data: The RNA counts
+****
 ### **8. Visualization of the genomes (R)**
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 

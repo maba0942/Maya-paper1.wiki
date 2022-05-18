@@ -65,10 +65,11 @@ prokka \
 ****
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)
-![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
-
 Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
+![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
+
+
 ****
 ### **5. Reads preprocessing (Illumina):** 
 _trimming and quality control (before and after to check the difference)
@@ -166,6 +167,8 @@ bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembl
 ```
 ****
 ### **8. Visualization of the genomes (R):**
+Input Data: Differential expression table in R
+Output Data: Plot in R
 ```
 #Downloading the packages
 if (!requireNamespace("BiocManager", quietly = TRUE))
@@ -224,8 +227,7 @@ head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
 
 
 
-Input Data: Differential expression table in R
-Output Data: Plot in R
+
 ****
 
 

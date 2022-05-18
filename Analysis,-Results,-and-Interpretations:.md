@@ -202,6 +202,11 @@ dds <- DESeq(dds)
 res <- results(dds)
 res
 ```
+```
+#Exploring and exporting results
+#MA-plot
+plotMA(res, ylim=c(-10,10))
+```
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 
 

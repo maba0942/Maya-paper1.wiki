@@ -33,8 +33,8 @@ In order to evaluate our assembled genome we use Quast software which creates st
 
 ![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
 
-_Here we can see in the report as a result that:__
-_•	The GC(%) is almost equal to Reference GC (%)_
+_Here we can see in the report as a result that:_
+ •	_The GC(%) is almost equal to Reference GC (%)_
 _•	The total length is almost equal to reference length._
 _•	N50=NG50_
 _•	N75=NG75_

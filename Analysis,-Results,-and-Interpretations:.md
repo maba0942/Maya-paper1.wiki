@@ -96,8 +96,25 @@ E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
 
 
 **(Illumina) Trimmomatic**
+```
+# Loading modules
+module load bioinfo-tools
+module load trimmomatic
+
+# My commands
+trimmomatic PE /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data/Illumina/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz  /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_$/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_unpaired.fq.gz /home/$/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_unpaired.fq.gz ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3 \
+TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+```
 
 **Quality Control after trimming**
+```
+#Dowloading modules
+module load bioinfo-tools
+module load FastQC
+
+#FastQC for trimmed-DNA
+fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_forward_unpaired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_paired.fq.gz /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output/lane1_reverse_unpaired.fq.gz --outdir=/home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/FastQC_after_trimming_output
+```
 lane1_forward_paired.fq.gz
 ![image](https://user-images.githubusercontent.com/98015207/168811406-50e0fd36-db62-415c-9dd9-e842e41cd1d2.png)
 

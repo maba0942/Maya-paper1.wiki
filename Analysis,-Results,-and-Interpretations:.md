@@ -1,4 +1,3 @@
-****
 #### Welcome to Maya-paper1 wiki!
 ****
 ### **1. Genome assembly:**

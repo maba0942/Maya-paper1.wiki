@@ -77,7 +77,6 @@ Fast QC (before and after to check the differences)
 **5.1 Quality Control before trimming:**
 ```
 #Dowloading modules
-
 module load bioinfo-tools
 module load FastQC
 

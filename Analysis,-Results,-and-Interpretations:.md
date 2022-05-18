@@ -72,8 +72,8 @@ Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
 ****
 ### **5. Reads preprocessing (Illumina):** 
-trimming and quality control (before and after to check the difference)
-Fast QC (before and after to check the differences)
+_trimming and quality control (before and after to check the difference)
+Fast QC (before and after to check the differences)_  
 **5.1 Quality Control before trimming:**
 ```
 #Dowloading modules

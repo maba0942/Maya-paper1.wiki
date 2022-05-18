@@ -153,6 +153,36 @@ fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output
 Htseq (software)
 Input Data: Alignment result with mapped RNA
 Output Data: The RNA counts
+```
+# Loading modules
+module load bioinfo-tools
+module load bwa
+module load samtools
+
+# My Commands
+bwa index /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
+
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797972_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_anal$
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797973_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797973_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_anal$
+
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_BH/trim_paired_ERR1797974_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/trim_paired_ERR1797974_pass_2.fastq.gz | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_BH_paired_ERR1797974.bam
+
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797969_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797969_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_a$
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797970_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797970_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_a$
+bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797971_pass_1.fastq.gz \
+/home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/transcriptomics_data/RNA-Seq_Serum/trim_paired_ERR1797971_pass_2.fastq.gz | samtools view -b | samtools sort -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/RNA_mapping/RNA_mapping_Serum_paired_ERR1797971.bam
+```
 ****
 ### **8. Visualization of the genomes (R)**
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)

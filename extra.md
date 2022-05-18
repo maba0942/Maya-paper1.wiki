@@ -65,14 +65,21 @@ prokka \
 ****
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)
-![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
-
 Input Data: Assembled genome/reference genome
 Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
+![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
+
+
 ****
 ### **5. Reads preprocessing (Illumina):** 
-_trimming and quality control (before and after to check the difference)
-Fast QC (before and after to check the differences)_  
+_trimming and quality control (before and after to check the difference)_
+Fast QC (before and after to check the differences)
+Input Data: 1-QC: not assembled DNA
+            2-trimming: unassembled DNA
+            3-QC: trimmed
+Output Data: 1-HTML file with quality
+             2-trimmed DNA
+             3- HTML file with quality  
 **5.1 Quality Control before trimming:**
 ```
 #Dowloading modules
@@ -127,12 +134,7 @@ lane1_reverse_unpaired.fq.gz
 ![image](https://user-images.githubusercontent.com/98015207/168811807-d0609ae1-660d-4772-937b-c90e2da6d376.png)
 
 
-Input Data: 1-QC: not assembled DNA
-            2-trimming: unassembled DNA
-            3-QC: trimmed
-Output Data: 1-HTML file with quality
-             2-trimmed DNA
-             3- HTML file with quality
+
 ****
 ### **6. RNA-Seq reads (mapping):**
 Mapping BWA (map to the genome that we assembled) (Software)
@@ -166,6 +168,8 @@ bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembl
 ```
 ****
 ### **8. Visualization of the genomes (R):**
+Input Data: Differential expression table in R
+Output Data: Plot in R
 ```
 #Downloading the packages
 if (!requireNamespace("BiocManager", quietly = TRUE))
@@ -224,8 +228,7 @@ head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
 
 
 
-Input Data: Differential expression table in R
-Output Data: Plot in R
+
 ****
 
 

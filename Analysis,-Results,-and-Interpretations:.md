@@ -12,6 +12,18 @@ And according to the report file which we got from the result, we can see that w
 
 ### **2. Assembly Evaluation:**
 **Quast**
+```
+# Loading modules
+
+module load bioinfo-tools
+module load quast
+
+# Commands
+
+quast.py /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta \
+-r /home/mayaba/Maya/Maya-paper1/genome_analyses/data/reference_genome.fna.gz \
+-o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data
+```
 
 ![image](https://user-images.githubusercontent.com/98015207/168479190-34c0564e-9095-4a84-9576-111894455aa7.png)
 

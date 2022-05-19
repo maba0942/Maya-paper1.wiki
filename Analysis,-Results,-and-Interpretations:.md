@@ -63,10 +63,12 @@ The software predicts the number of contigs, bases, CDS, rRNA, tRNA, and tmRNA:
 
 ![image](https://user-images.githubusercontent.com/98015207/169266011-753ee135-fdf5-4f9f-9dc7-a242b813fe21.png)
 
-_The output of this analysis is a collect of files with different formats like: .faa, .ffn, .fna, .gbk, .gff ... _  
+_The output of this analysis is a collect of files with different formats like:(.faa, .ffn, .fna, .gbk, .gff ...)_  
 
-_The GFF one will be used in further analysis like (RNA reads counts and expression) and it contains the gene predictions._
-_and also by using this command:_  
+_The GFF one will be used in further analysis like (RNA reads counts and expression) and it contains the gene predictions._  
+  
+_and also by using this command:_   
+
 ```
 grep "hypothetical" annotation_output_data_prokka.gff | wc
 ```

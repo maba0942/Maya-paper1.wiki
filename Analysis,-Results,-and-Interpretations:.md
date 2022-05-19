@@ -59,22 +59,21 @@ prokka \
 --species faecium \
 --strain E745 \                                                                                                                                                                                                    --gram +/pos \                                                                                                                                                                                                     /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
 ```
-
-It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
-Prokka also stores the output in a multitude of other formats, which can be used by the researcher for a closer look.
-The result is a list of file ending with .faa, .ffn, .fna, .gbk, .gff, etc. The file of our interest is the .gff file as it will be used in the RNA read count and expression analysis.
-
-
+The software predicts the number of contigs, bases, CDS, rRNA, tRNA, and tmRNA:
 
 ![image](https://user-images.githubusercontent.com/98015207/169266011-753ee135-fdf5-4f9f-9dc7-a242b813fe21.png)
 
-after we get the out put and by using this command: 
+_The output of this analysis is a collect of files with different formats like: .faa, .ffn, .fna, .gbk, .gff ... _  
+
+_The GFF one will be used in further analysis like (RNA reads counts and expression) and it contains the gene predictions with a locus tag and the size in base pairs._
+_and also by using this command:_
+
 ```
 grep "hypothetical" annotation_output_data_prokka.gff | wc
 ```
 _we can get the number of the hypothetical protein which is: `1372`_  
   
-_and also we can visualize the result by using the Artemis:_
+_Furthermore, we can visualize the result by using the Artemis:_
 
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
 

@@ -64,10 +64,7 @@ and by using this command:
 ```
 grep "hypothetical" annotation_output_data_prokka.gff | wc
 ```
-we can get the number of the hypothetical which is:
-```
-1372
-```
+we can get the number of the hypothetical which is: `1372`
 ****
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)

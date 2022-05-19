@@ -151,13 +151,8 @@ lane1_reverse_paired.fq.gz
 lane1_reverse_unpaired.fq.gz
 ![image](https://user-images.githubusercontent.com/98015207/168811807-d0609ae1-660d-4772-937b-c90e2da6d376.png)
 
+_As we can see here that the trimming didn't help so much in enhancing the quality of the data._  
 
-Input Data: 1-QC: not assembled DNA
-            2-trimming: unassembled DNA
-            3-QC: trimmed
-Output Data: 1-HTML file with quality
-             2-trimmed DNA
-             3- HTML file with quality
 ****
 ### **6. RNA-Seq reads (mapping):**
 Mapping BWA (map to the genome that we assembled) (Software)

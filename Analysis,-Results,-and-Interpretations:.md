@@ -64,6 +64,7 @@ after we get the out put and by using this command:
 grep "hypothetical" annotation_output_data_prokka.gff | wc
 ```
 we can get the number of the hypothetical protein which is: `1372`
+_and also we can visualize the result by using the Artemis:_
 
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
 

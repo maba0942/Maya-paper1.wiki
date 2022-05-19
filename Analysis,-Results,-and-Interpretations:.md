@@ -105,12 +105,14 @@ fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data
 ```
 
 
-The output is an HTML file of the report, as well as a (.txt) file.
-E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+_The output is an HTML file of the report, as well as a (.txt) file._  
+_E745-1.L500_SZAXPI015146-56_1_clean.fq.gz_  
+
 ![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)
 
 
-E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+_E745-1.L500_SZAXPI015146-56_2_clean.fq.gz_  
+
 ![image](https://user-images.githubusercontent.com/98015207/168811289-f46e8c84-25bd-48cc-8793-3bd1c27adfdd.png)
 
 

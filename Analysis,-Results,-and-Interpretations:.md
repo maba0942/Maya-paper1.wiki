@@ -44,9 +44,7 @@ _•	Largest contig is almost equal to total length_
 _Which consider as good results._
 ****
 ### **3. Structural and functional annotation:**
-Prockka (software) 
-Input Data: Assembled genome(context)
-Output Data: Structural and functional information about the gene
+In this step we are using Prockka (software) to do structural and functional annotation of the assembled genome(context)
 ```
 # Loading modules
 module load bioinfo-tools
@@ -62,6 +60,14 @@ prokka \
 --strain E745 \                                                                                                                                                                                                    --gram +/pos \                                                                                                                                                                                                     /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
 ```
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
+and by using this command: 
+```
+grep "hypothetical" annotation_output_data_prokka.gff | wc
+```
+we can get the number of the hypothetical which is:
+```
+1372
+```
 ****
 ### **4. Synteny comparison (Homology search):**
 Blastn (BLAST)

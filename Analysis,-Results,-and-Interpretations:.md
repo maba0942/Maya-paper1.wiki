@@ -92,7 +92,7 @@ _Blue regions: refer to inversions between the sequences._
 ****
 ### **5. Reads preprocessing (Illumina):** 
 
-**5.1 Quality Control before trimming:**
+**5.1 Quality Control before trimming:**  
 _Here we are doing quality control (Fast QC) before and after trimming to check the differences)._
 
 ```
@@ -105,7 +105,7 @@ fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data
 ```
 
 
-_The output is an HTML file of the report, as well as a (.txt) file._  
+_The output is (.txt) file, as well as a HTML file of the report as shown below._  
 _E745-1.L500_SZAXPI015146-56_1_clean.fq.gz_  
 
 ![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)

@@ -85,9 +85,9 @@ Here in this step we are using Blastn (BLAST) to align the assembled genome with
 
 ![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
 
-(Artemis Comparison Tool (ACT)) is software that shows the different genes that exist on the genomes and marks them by red and blue color regions.
-Red regions: refer to sequences matched in the same order.
-Blue regions: refer to inversions between the sequences.
+_(Artemis Comparison Tool (ACT)) is software that shows the different genes that exist on the genomes and marks them by red and blue color regions._  
+_Red regions: refer to sequences matched in the same order._  
+_Blue regions: refer to inversions between the sequences._
 
 ****
 ### **5. Reads preprocessing (Illumina):** 

@@ -44,7 +44,7 @@ _•	Largest contig is almost equal to total length_
 _Which consider as good results._
 ****
 ### **3. Structural and functional annotation:**
-In this step we are using Prockka (software) to do structural and functional annotation of the assembled genome(context)
+In this step we are using Prockka (software) to do structural and functional annotation of the assembled genome(context) in order to figure out the functions for certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.
 ```
 # Loading modules
 module load bioinfo-tools
@@ -59,6 +59,15 @@ prokka \
 --species faecium \
 --strain E745 \                                                                                                                                                                                                    --gram +/pos \                                                                                                                                                                                                     /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
 ```
+
+It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
+Prokka also stores the output in a multitude of other formats, which can be used by the researcher for a closer look.
+The result is a list of file ending with .faa, .ffn, .fna, .gbk, .gff, etc. The file of our interest is the .gff file as it will be used in the RNA read count and expression analysis.
+
+
+
+![image](https://user-images.githubusercontent.com/98015207/169266011-753ee135-fdf5-4f9f-9dc7-a242b813fe21.png)
+
 after we get the out put and by using this command: 
 ```
 grep "hypothetical" annotation_output_data_prokka.gff | wc

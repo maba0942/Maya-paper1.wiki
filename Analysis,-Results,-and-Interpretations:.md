@@ -155,9 +155,9 @@ _As we can see here that the trimming didn't help so much in enhancing the quali
 
 ****
 ### **6. RNA-Seq reads (mapping):**
-Mapping BWA (map to the genome that we assembled) (Software)
-Input Data: RNA sequence / the genome that we assembled
-Output Data: Alignment result
+_In this step we need to map RNA reads to the assembled genome using (BWA and Samtools) in order to do the expression analysis in the next step.
+To carry out the expression analysis in the next step, RNA reads need to be mapped to our genome assembly first. The tools used are BWA and Samtools._  
+
 ```
 #Dowloading modules
 module load bioinfo-tools
@@ -168,9 +168,8 @@ fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data/trimming_output
 ```
 ****
 ### **7. Differential expression:**
-Htseq (software)
-Input Data: Alignment result with mapped RNA
-Output Data: The RNA counts
+_We are using Htseq to count the mapped-RNA reads for differential expression analysis._  
+
 ```
 # Loading modules
 module load bioinfo-tools
@@ -186,8 +185,8 @@ bwa mem /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembl
 ```
 ****
 ### **8. Visualization of the genomes (R):**
-Input Data: Differential expression table in R
-Output Data: Plot in R
+DESeq2 package in R is using for statistical analysis of the output.
+
 ```
 #Downloading the packages
 if (!requireNamespace("BiocManager", quietly = TRUE))
@@ -223,13 +222,16 @@ dds <- DESeq(dds)
 res <- results(dds)
 res
 ```
+and we do plot to visualize the genome where the blue color refers significant based on P-value (statistics value) as we can see in the figure below:
 ```
 #Exploring and exporting results
 #MA-plot
 plotMA(res, ylim=c(-10,10))
 ```
+
 ![image](https://user-images.githubusercontent.com/98015207/168657637-f6112b78-1a53-4ef9-8fc6-e937e6533e71.png)
 
+![image](https://user-images.githubusercontent.com/98015207/169370073-dc66f4fa-1321-4ef0-b7e7-8f9ef524fb70.png)
 
 
 ```

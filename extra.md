@@ -44,9 +44,7 @@ _•	Largest contig is almost equal to total length_
 _Which consider as good results._
 ****
 ### **3. Structural and functional annotation:**
-Prockka (software) 
-Input Data: Assembled genome(context)
-Output Data: Structural and functional information about the gene
+In this step we are using Prockka (software) to do structural and functional annotation of the assembled genome(context) in order to figure out the functions for certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.
 ```
 # Loading modules
 module load bioinfo-tools
@@ -61,26 +59,42 @@ prokka \
 --species faecium \
 --strain E745 \                                                                                                                                                                                                    --gram +/pos \                                                                                                                                                                                                     /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assembly/genome_assembly.contigs.fasta
 ```
+The software predicts the number of contigs, bases, CDS, rRNA, tRNA, and tmRNA:
+
+![image](https://user-images.githubusercontent.com/98015207/169266011-753ee135-fdf5-4f9f-9dc7-a242b813fe21.png)
+
+_The output of this analysis is a collect of files with different formats like:(.faa, .ffn, .fna, .gbk, .gff ...)_  
+
+_The GFF one will be used in further analysis like (RNA reads counts and expression) and it contains the gene predictions._  
+  
+_and also by using this command:_   
+
+```
+grep "hypothetical" annotation_output_data_prokka.gff | wc
+```
+_we can get the number of the hypothetical protein which is: `1372`_  
+  
+_Furthermore, we can visualize the result by using the (Artemis Comparison Tool (ACT)):_
+
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
+
 ****
 ### **4. Synteny comparison (Homology search):**
-Blastn (BLAST)
-Input Data: Assembled genome/reference genome
-Output Data: How similar they are, and we can visualize (Artemis Comparison Tool (ACT))
+Here in this step we are using Blastn (BLAST) to align the assembled genome with the reference genome from NCBI in order to see how similar they are, and after this we can visualize the result by using (Artemis Comparison Tool (ACT)).
+
+
 ![act homology research](https://user-images.githubusercontent.com/98015207/168813524-afe38fae-d7a9-4ff5-92f1-438115b07ef6.png)
 
+_(Artemis Comparison Tool (ACT)) is software that shows the different genes that exist on the genomes and marks them by red and blue color regions._  
+_Red regions: refer to sequences matched in the same order._  
+_Blue regions: refer to inversions between the sequences._
 
 ****
 ### **5. Reads preprocessing (Illumina):** 
-_trimming and quality control (before and after to check the difference)_
-Fast QC (before and after to check the differences)
-Input Data: 1-QC: not assembled DNA
-            2-trimming: unassembled DNA
-            3-QC: trimmed
-Output Data: 1-HTML file with quality
-             2-trimmed DNA
-             3- HTML file with quality  
-**5.1 Quality Control before trimming:**
+
+**5.1 Quality Control before trimming:**  
+_Here we are doing quality control (Fast QC) before and after trimming to check the differences)._
+
 ```
 #Dowloading modules
 module load bioinfo-tools
@@ -91,17 +105,22 @@ fastqc /home/mayaba/Maya/Maya-paper1/genome_analyses/data/raw_data/genomics_data
 ```
 
 
-E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+_The output is (.txt) file, as well as a HTML file of the report as shown below._  
+_E745-1.L500_SZAXPI015146-56_1_clean.fq.gz_  
+
 ![image](https://user-images.githubusercontent.com/98015207/168811175-38f8775a-9148-4595-94e2-98ad713b548f.png)
 
 
-E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+_E745-1.L500_SZAXPI015146-56_2_clean.fq.gz_  
+
 ![image](https://user-images.githubusercontent.com/98015207/168811289-f46e8c84-25bd-48cc-8793-3bd1c27adfdd.png)
 
 
 
 
-**5.2 (Illumina) Trimmomatic:**
+**5.2 (Illumina) Trimmomatic:**  
+_Trimmomatic is software that is used to remove low-quality bases and reads for unassembled DNA._  
+
 ```
 # Loading modules
 module load bioinfo-tools
@@ -134,7 +153,12 @@ lane1_reverse_unpaired.fq.gz
 ![image](https://user-images.githubusercontent.com/98015207/168811807-d0609ae1-660d-4772-937b-c90e2da6d376.png)
 
 
-
+Input Data: 1-QC: not assembled DNA
+            2-trimming: unassembled DNA
+            3-QC: trimmed
+Output Data: 1-HTML file with quality
+             2-trimmed DNA
+             3- HTML file with quality
 ****
 ### **6. RNA-Seq reads (mapping):**
 Mapping BWA (map to the genome that we assembled) (Software)

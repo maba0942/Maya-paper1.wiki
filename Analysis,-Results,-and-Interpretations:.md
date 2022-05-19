@@ -117,7 +117,7 @@ _E745-1.L500_SZAXPI015146-56_2_clean.fq.gz_
 
 
 
-
+**
 **5.2 (Illumina) Trimmomatic:**  
 _Trimmomatic is software that is used to remove low-quality bases and reads for unassembled DNA._  
 

@@ -246,6 +246,13 @@ head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
 ```
 ![image](https://user-images.githubusercontent.com/98015207/168660212-31da8b5b-65e8-4125-b528-a2e133cd8b4a.png)
 
+And finally by comparing `annotation_output_data_prokka.ffn` with the top 5 Maximum values that we got in R table we can get:
+`>EFEADKAH_00588 Phosphoribosylformylglycinamidine synthase subunit PurS
+>EFEADKAH_00587 Phosphoribosylformylglycinamidine synthase subunit PurQ
+>EFEADKAH_00589 Phosphoribosylaminoimidazole-succinocarboxamide synthase
+>EFEADKAH_00586 Phosphoribosylformylglycinamidine synthase subunit PurL
+>EFEADKAH_00585 Amidophosphoribosyltransferase`
+
 
 
 

@@ -246,7 +246,7 @@ head(res[order(decreasing=TRUE,-res$log2FoldChange),],5)
 ```
 ![image](https://user-images.githubusercontent.com/98015207/168660212-31da8b5b-65e8-4125-b528-a2e133cd8b4a.png)
 
-And finally by comparing `annotation_output_data_prokka.ffn` with the top 5 Maximum values that we got in R table we can get:
+And finally by comparing `annotation_output_data_prokka.ffn` with the top 5 Maximum values that we got in R table we can get the five most upregulated genes:
 
 ![image](https://user-images.githubusercontent.com/98015207/169376920-2329f789-cebd-408e-b3e3-540bea02dd53.png)
 

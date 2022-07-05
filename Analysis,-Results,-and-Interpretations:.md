@@ -88,13 +88,13 @@ _Furthermore, we can visualize the result by using the (Artemis Comparison Tool 
 
 ![artemis ](https://user-images.githubusercontent.com/98015207/168815109-d345bb72-9b3d-4949-8b5f-e39267b31f03.png)
 
-In my assembly I found 3207 genes.
+_In my assembly I found 3207 genes._
 ![image](https://user-images.githubusercontent.com/98015207/177332703-8d61b1dc-e543-4be1-80e5-3d3fcd064ce2.png)
 
-In the article 3217 genes.
-which refers that the article could read(annotated) 10 more genes that I have.
-And this means that the assembly has annotated well.
-The numbers are almost the same.
+_In the article 3217 genes._
+_which refers that the article could read(annotated) 10 more genes that I have._
+_And this means that the assembly has annotated well._
+_The numbers are almost the same._
 
 
 ****

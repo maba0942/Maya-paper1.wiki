@@ -244,7 +244,8 @@ dds <- DESeq(dds)
 res <- results(dds)
 res
 ```
-and we do plot to visualize the genome where the blue color refers significant based on P-value (statistics value) as we can see in the figure below:
+The plot visualizes the genome where the blue dots indicate differences in gene expression (based on P-value (statistics value)) while the black dots refer to non-significant differences. So as a result, we can figure out from the plot that many genes were expressed differently between the two conditions (upon growth in rich medium (BHI) and in human serum) as we can see in the figure below:
+
 ```
 #Exploring and exporting results
 #MA-plot

@@ -30,18 +30,28 @@ quast.py /home/mayaba/Maya/Maya-paper1/genome_analyses/analyses/01_genome_assemb
 -o /home/mayaba/Maya/Maya-paper1/genome_analyses/output_data
 ```
 
-In order to evaluate our assembled genome we use Quast software which creates statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tex). 
+In order to evaluate our assembled genome, we used Quast software which run the reference genome from NCBI (which derived from the Enterococcus faecium species, however it was not the exact same strain that has been used in the paper) and the previous genome assembly.contigs.fasta file that we got from the previous step as inputs then creates as an output: statistics files about the assembled genome. These files show the quality statistics in different formats like (txt, pdf, HTML, and tex).
 
-![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
+And as we can see in the report that we got 9 contigs in the assembly:
+![image](https://user-images.githubusercontent.com/98015207/177330972-3241a7ff-4ff5-4dbe-865a-4434342b819f.png)
+
+compared to the genome assembly output that claimed 8 contigs:
+![image](https://user-images.githubusercontent.com/98015207/177331075-6f979860-4ffa-4fd2-a143-848dbb135d86.png)
+
+
+
   
 _Here we can see in the report as a result that:_  
-_•	The GC(%) is almost equal to Reference GC (%)_  
-_•	The total length is almost equal to reference length._  
-_•	N50=NG50_  
+_•	The GC(%) (37.79%) is almost equal to Reference GC (%)(37.88%)._  
+_•	The total length (roughly 3.1 mb) is almost equal to reference length (2.9 mb)._  
+_•	N50=NG50 and also N50 is almost the same as the longest contig._  
 _•	N75=NG75_  
 _•	L75=LG75_  
-_•	Largest contig is almost equal to total length_  
-_Which consider as good results._
+_•	Largest contig (almost 2.7 mb) is not much shorter than the total genome length (almost 3.1 mb)._ 
+
+
+ 
+![image](https://user-images.githubusercontent.com/98015207/168821712-3d2495f5-eb32-41f6-b98f-823c93313221.png)
 ****
 ### **3. Structural and functional annotation:**
 In this step we are using Prockka (software) to do structural and functional annotation of the assembled genome(context) in order to figure out the functions for certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.

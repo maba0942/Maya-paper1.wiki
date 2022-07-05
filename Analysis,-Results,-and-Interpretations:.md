@@ -278,6 +278,11 @@ And finally by comparing `annotation_output_data_prokka.ffn` with the top 5 Maxi
 
 
 ****
+### **Conclusion:**
+
+The Differential expression analyses gives us the same result as the paper-1 which is that 
+the proteins expressed by the genes found in this study to be necessary for human serum growth could be candidates for the creation of novel anti-infectives for the treatment of bloodstream infections caused by multi-drug resistant E. faecium.
 
 
+****
 

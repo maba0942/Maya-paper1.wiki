@@ -99,6 +99,8 @@ _(Artemis Comparison Tool (ACT)) is software that shows the different genes that
 _Red regions: refer to sequences matched in the same order._  
 _Blue regions: refer to inversions between the sequences._
 
+The sequences appear to be present in the reference genome generally, despite the fact that the genomes' ordering differs significantly in many places. The fact that the reference genome most likely comes from a different strain can be used to explain the change in order. Perhaps there was some mis-assembly as well. Which indicate that the quality of my assembly considers as a good since it had covered the most sequences.
+
 ****
 ### **5. Reads preprocessing (Illumina):** 
 
